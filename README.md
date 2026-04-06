@@ -6,9 +6,10 @@ Glioblastoma multiforme is the most common type of primary brain tumor in adults
 
 1. [Prerequisites](#prerequisites)
 2. [Environment Setup](#environment-setup)
-3. [Running the Scripts](#running-the-scripts)
-4. [Project Structure](#project-structure)
-5. [References](#references)
+3. [Dataset](#dataset)
+4. [Running the Scripts](#running-the-scripts)
+5. [Project Structure](#project-structure)
+6. [References](#references)
 
 ## Prerequisites
 
@@ -16,6 +17,10 @@ Before installing this project, make sure you have the following installed on yo
 
 - [Python 3.8](https://www.python.org/downloads/)
 - [Git](https://git-scm.com/) (optional, but recommended)
+
+## Dataset
+
+The dataset is freely accessible but must be requested. Instructions can be found at: http://braintumorsegmentation.org/
 
 ## Environment Setup
 
@@ -83,8 +88,6 @@ Here’s an overview of the project structure to help you navigate between the v
 ```bash
 MGMT_Promoter_Methylation_Prediction/
 │
-├── Dataset/
-│   └── infos_for_dataset.md            # Instructions to access the dataset
 │
 ├── raw_results/                        # Generated  results
 │   └── vgg-16
